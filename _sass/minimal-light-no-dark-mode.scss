@@ -293,9 +293,7 @@ img {
 
 header {
   width:320px;
-  float:left;
-  margin-left:640px; // push the fixed sidebar to the right column (960px wrapper - 320px)
-  position:fixed;
+  float:right; // right-hand sidebar, scrolls with the page
   -webkit-font-smoothing:subpixel-antialiased;
   padding-top:4.0em;
   text-align:center
@@ -382,10 +380,8 @@ hr {
 
 footer {
   width:320px;
-  float:left;
-  margin-left:640px; // keep the footer under the right-hand sidebar
-  position:fixed;
-  bottom:30px;
+  float:right;
+  clear:right;
   -webkit-font-smoothing:subpixel-antialiased;
   text-align:center;
 }
