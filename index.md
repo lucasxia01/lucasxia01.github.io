@@ -4,19 +4,15 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+Hi! I'm a Ph.D. at New York University advised by Benedikt Bünz working on cryptography. <!-- TODO: update your role/bio, e.g., "I am a Ph.D. student at NYU advised by ..." -->
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- **Cryptography:** proof systems (SNARKs), verifiable computation
 
 ## News
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- **[Aug. 2026]** New preprint "Limber: Low Overhead SNARKs for Integers from Any PCS" coming soon to the Cryptology ePrint Archive.
 
 {% include_relative _includes/publications.md %}
 
