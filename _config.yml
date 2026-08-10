@@ -6,13 +6,26 @@ email: lucasxia (at) nyu.edu
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Lucas Xia
+keywords: Lucas Xia, cryptography, zero-knowledge proofs, zk-SNARKs, SNARKs, verifiable computation
 description: Lucas Xia's personal homepage.
 canonical: https://lucasxia01.github.io/
+url: https://lucasxia01.github.io # base URL; used by jekyll-sitemap and jekyll-seo-tag for absolute links
+author: Lucas Xia
+
+# jekyll-seo-tag adds Open Graph / Twitter cards / JSON-LD; jekyll-sitemap generates /sitemap.xml
+# Both are supported natively by GitHub Pages.
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Google Search Console verification (URL-prefix property -> "HTML tag" method):
+# paste the content="..." token from Google here and uncomment.
+webmaster_verifications:
+  google: cH2sSc1CK0WtqzMEdBLNME0yLCkO8lpXIWATpprmIa0
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: # https://scholar.google.com/citations?user=YOUR_ID
+google_scholar: https://scholar.google.com/citations?user=hKscL90AAAAJ&hl=en
 cv_link: assets/files/CV.pdf
 github_link: https://github.com/lucasxia01
 linkedin: # https://www.linkedin.com/in/your-profile
@@ -26,7 +39,7 @@ favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
-enable_footnote: true
+enable_footnote: false
 
 # Auto Dark Mode
 # You may use the option to disable the automatic dark theme

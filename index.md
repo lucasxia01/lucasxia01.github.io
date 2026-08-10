@@ -1,5 +1,6 @@
 ---
 layout: homepage
+image: /assets/img/lucas-headshot.jpeg # og:image for link previews
 ---
 
 ## About Me
