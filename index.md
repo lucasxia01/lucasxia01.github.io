@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-Hi! I'm a Ph.D. at New York University advised by Benedikt Bünz working on cryptography. <!-- TODO: update your role/bio, e.g., "I am a Ph.D. student at NYU advised by ..." -->
+Hi! I'm a Ph.D. at New York University advised by Benedikt Bünz. <!-- TODO: update your role/bio, e.g., "I am a Ph.D. student at NYU advised by ..." -->
 
 ## Research Interests
 
