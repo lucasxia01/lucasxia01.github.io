@@ -2,13 +2,11 @@ main:
 
   - title: "Limber: Low Overhead SNARKs for Integers from Any PCS"
     authors: <strong>Lucas Xia*</strong>, Jessica Chen*, Wilson Nguyen, Benedikt Bünz (*Equal contribution)
-    conference_short: ePrint
     # pdf: TODO — add the eprint link once the paper is posted
     notes: 'Preprint coming soon'
 
   - title: "MuxProofs: Succinct Arguments for Machine Computation from Vector Lookups"
     authors: Zijing Di, <strong>Lucas Xia</strong>, Wilson Nguyen, Nirvan Tyagi
-    conference_short: ASIACRYPT
     conference: <strong>ASIACRYPT 2024</strong>
     pdf: https://eprint.iacr.org/2023/974.pdf
     page: https://eprint.iacr.org/2023/974

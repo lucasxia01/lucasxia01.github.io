@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-Hi! I'm a second-year Ph.D. student at New York University advised by Benedikt Bünz. I'm interested in *cryptography*, including proof systems and other verifiable computation.
+Hi! I'm a second-year Ph.D. student at New York University advised by [Benedikt Bünz](https://cs.nyu.edu/~bb/). I'm interested in *cryptography*, including proof systems and other verifiable computation.
 
 ## News
 
