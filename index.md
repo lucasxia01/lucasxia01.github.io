@@ -9,7 +9,7 @@ Hi! I'm a second-year Ph.D. student at New York University advised by [Benedikt 
 
 ## News
 
-- **[Aug. 2026]** New work "Limber: Low Overhead SNARKs for Integers from Any PCS" coming soon to ePrint.
+- **[Aug. 2026]** ["Limber: Low Overhead SNARKs for Integers from Any PCS"](https://eprint.iacr.org/2026/1635) is on ePrint!
 
 {% include_relative _includes/publications.md %}
 
